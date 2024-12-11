@@ -29,11 +29,11 @@
 
 .boton{
 	position: absolute;
-	top: 91.7%;
+	top: 93.5%;
 	left: 6%;
 	background-image: url(../images/boton.png);
 	width: 89%;
-	height: 6%;
+	height: 2.7%;
 	background-repeat: no-repeat;
 	background-position: center center;
 	cursor: pointer;

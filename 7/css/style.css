@@ -36,7 +36,7 @@
 }
 
 .c_back1, .item_c1{
-	top: 40%;
+	top: 39.7%;
 	width: var(--w_card);
 	left: var(--l_card);
 	height: var(--h_card);
@@ -119,13 +119,13 @@
 
 	#options1{
 		margin: 0.6% 0;
-		width: 413px;
+		width: 99%;
 		height: 56px;
 	}
 
 	#options2{
 		margin: 0.6% 0;
-		width: 413px;
+		width: 99%;
 		height: 56px;
 	}
 }

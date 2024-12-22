@@ -31,7 +31,7 @@
 
 .card_item{
 	position: absolute;
-	cursor: pointer;
+	cursor: default;
 	display: block;
 }
 
@@ -98,7 +98,7 @@
 	height: 6%;
 	background-repeat: no-repeat;
 	background-position: center center;
-	cursor: pointer;
+	cursor: default;
 	display: block;
 }
 

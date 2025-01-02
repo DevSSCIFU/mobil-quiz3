@@ -1,0 +1,135 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+	transition: all .3s;
+	--w_card: 97%;
+	--l_card: 3.2%;
+	--h_card: 5.9vh;
+}
+
+body{
+	overflow: hidden;
+}
+
+#container{
+	background-color: #006915;
+	height: 100vh;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;	
+	width: 100vw;
+}
+
+#logo{
+	height: 7%;
+	width: auto;
+	margin-left: 4%;
+}
+
+#titulo{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: white;
+	font-size: 1.4em;
+}
+
+#tarjeta{
+	background-color: white;
+	color:#006915;
+	padding:4% 7% 3% 6%;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	margin: 1% 2%; 
+	font-weight: bold;
+	border-radius: 6%;
+	text-align: left;
+	border: 2px solid white;
+	font-size: 1.4em;
+}
+
+.marco{
+	position: absolute;
+	top: 73%;
+	left: 13%;
+	font-size: 5em;
+	color: white;
+	text-align: center;
+	z-index: 10;
+}
+
+.card_item{
+	position: absolute;
+	cursor: default;
+	display: block;
+}
+
+.c_back1, .item_c1, .img_optionA{
+	top: 50%;
+	width: var(--w_card);
+	left: var(--l_card);
+	height: var(--h_card);
+}
+
+.c_back2, .item_c2, .img_optionB{
+	top: 57%;
+	width: var(--w_card);
+	left: var(--l_card);
+	height: var(--h_card);
+}
+
+.img_option2, 
+.boton2{
+	display: none;
+}
+
+.boton{
+	position: absolute;
+	top: 87%;
+	left: 6%;
+	background-image: url(../images/boton.png);
+	width: 89%;
+	height: 6%;
+	background-repeat: no-repeat;
+	background-position: center center;
+	cursor: default;
+	display: block;
+}
+
+@media screen and (max-width: 375px) {
+
+	#container {
+		width: 375px;
+		height: 812px;
+	}
+}
+
+@media screen and (max-width: 575px) {
+
+	*{
+		--w_card: 98.5%;
+		--l_card: 1.5%;
+		--h_card: 5.6vh;	
+	}
+
+	#tarjeta{
+		margin: 6.5% 2%; 
+	}
+
+	.c_back1, .item_c1, .img_optionA{
+		top: 43%;
+	}
+
+	.c_back2, .item_c2, .img_optionB{
+		top: 51%;
+	}
+
+	.marco{
+		top: 69%;
+	}
+
+	.boton{
+		top: 85.2%;
+	}
+}

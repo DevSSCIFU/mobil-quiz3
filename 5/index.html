@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Riopan</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body translate="no">
+    <div id="container">
+		<img id="logo" src="images/riopan.png" alt="logo Riopan">
+		<div id="titulo">
+			<h1>Quiz Rápido</h1>
+		</div>
+
+		<div id="tarjeta">
+			<h2>Pregunta 3</h2><br>
+			<p>¿Qué sabor tiene Riopan?</p>
+		</div>
+    	<div class="card_item c_back1" onclick="inicio(); p1()">
+    		<audio id="sound1" src="audio/btn_bad_item.mp3" preload="auto"></audio>
+			<img id="optionsA" class="img_optionA" src="images/c1.png">
+			<img id="options1" class="img_option2" src="images/option2_a.png">
+		</div>
+	    <div class="card_item c_back2" onclick="inicio(); p2()">
+	    	<audio id="sound2" src="audio/btn_bad_item.mp3" preload="auto"></audio>
+	    	<img id="optionsB" class="img_optionB" src="images/c2.png">
+			<img id="options2" class="img_option2" src="images/option2_b.png">
+	    </div>
+	    <div class="card_item c_back3" onclick="inicio(); p3()">
+	    	<audio id="sound3" src="audio/btn_item.mp3" preload="auto"></audio>
+	    	<img id="optionsC" class="img_optionC" src="images/c3.png">
+			<img id="options3" class="img_option2" src="images/option2_c.png">
+	    </div>
+	    
+	    <div class="marco">
+	    	<div class="tiempo" id="tiempo">
+	    		00:00:30
+	    	</div>
+	
+	    </div>
+        <a><div id="miElement" class="boton2">
+        	<audio id="sound" src="audio/click.mp3" preload="auto"></audio>
+        </div></a>
+    </div>
+</body>
+<script type="text/javascript" src="js/main.js"></script>
+</html>

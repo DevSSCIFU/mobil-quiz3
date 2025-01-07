@@ -55,8 +55,8 @@ audio.addEventListener('canplaythrough', () => {
 	// Detener el audio después de 30 segundos (30000 milisegundos)
 	setTimeout(() => {
 		audio.pause();
-	  audio.play();}, 30000);
-  });
+	  	audio.play();}, 30000);
+  	});
 
 setInterval(() =>{
 	let tiempo = document.getElementById("tiempo")

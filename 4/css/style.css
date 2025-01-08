@@ -147,6 +147,7 @@ body{
 }
 
 @media screen and (max-width: 768px){
+	
 	.c_back1, .item_c1, .img_optionA{
 		top: 46%;
 	}

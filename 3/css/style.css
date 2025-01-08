@@ -145,3 +145,18 @@ body{
 		top: 85.2%;
 	}
 }
+
+@media screen and (max-width: 768px){
+		
+	.c_back1, .item_c1, .img_optionA{
+		top: 45%;
+	}
+
+	.c_back2, .item_c2, .img_optionB{
+		top: 53%;
+	}
+
+	.c_back3, .item_c3, .img_optionC{
+		top: 61%;
+	}
+}

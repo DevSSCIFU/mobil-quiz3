@@ -39,7 +39,7 @@ body{
 #tarjeta{
 	background-color: white;
 	color:#006915;
-	padding:4% 7% 4% 6%;
+	padding:4% 7% 3% 6%;
 	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 	margin: 1% 2%; 
 	font-weight: bold;
@@ -143,5 +143,19 @@ body{
 
 	.boton{
 		top: 85.2%;
+	}
+}
+
+@media screen and (max-width: 768px){
+	.c_back1, .item_c1, .img_optionA{
+		top: 46%;
+	}
+
+	.c_back2, .item_c2, .img_optionB{
+		top: 54%;
+	}
+
+	.c_back3, .item_c3, .img_optionC{
+		top: 62%;
 	}
 }

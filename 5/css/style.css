@@ -50,13 +50,17 @@ body{
 }
 
 .marco{
-	position: absolute;
-	top: 73%;
-	left: 13%;
 	font-size: 5em;
 	color: white;
 	text-align: center;
 	z-index: 10;
+}
+
+.tiempo{
+	position: absolute;
+	top: 78%;
+	left: 50%;
+	transform: translate(-50%, -50%);
 }
 
 .card_item{

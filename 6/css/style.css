@@ -50,13 +50,17 @@ body{
 }
 
 .marco{
-	position: absolute;
-	top: 73%;
-	left: 13%;
 	font-size: 5em;
 	color: white;
 	text-align: center;
 	z-index: 10;
+}
+
+.tiempo{
+	position: absolute;
+	top: 78%;
+	left: 50%;
+	transform: translate(-50%, -50%);
 }
 
 .card_item{
@@ -148,14 +152,14 @@ body{
 @media screen and (max-width: 768px){
 	
 	.c_back1, .item_c1, .img_optionA{
-		top: 49%;
+		top: 49.5%;
 	}
 
 	.c_back2, .item_c2, .img_optionB{
-		top: 56.8%;
+		top: 57%;
 	}
 
 	.c_back3, .item_c3, .img_optionC{
-		top: 64.8%;
+		top: 65%;
 	}
 }

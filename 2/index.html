@@ -8,45 +8,61 @@
 </head>
 <body translate="no">
     <header>
-        <img id="logo" src="./images/riopan.png" alt="logo Riopan">
+        <img id="logo" src="./images/logo.png" alt="logo Riopan">
     </header>
     <div id="titulo">
         <h2>Quiz Rápido</h2>
     </div>
     <div id="instrucciones">
-        <p>Responde correctamente las preguntas sobre Riopan en menos de 30 segundos.</p>
+        <div class="align">
         <p class="comoJugar">Cómo jugar</p>
-        <p>Cada pregunta tiene 3 posibles respuestas (A, B o C).</p>
-        <p>Solo una respuesta es correcta.</p>
-        <p class="comoJugar">Cómo responder</p>
-        <p>Lee la pregunta y selecciona la alternativa que creas correcta.</p>
-        <p>Toca la letra de la respuesta (A, B o C) en tu pantalla.</p>
-        <p class="comoJugar">Tiempo límite</p>
-        <p>Cada pregunta tiene un cronometro de 30 segundos.</p>
-        <p>Una vez finalizado el tiempo, si no has respondido se tomará la pregunta como errónea.</p>
-    </div>
-
-    <div id="tarjetas">
-<!--        <p>Preguntas:</p>-->
+        <img class="iconos" src="./images/iconoMegafono.png" alt="icono megafono">
+        </div>
         <ul>
-            <li>Pregunta 1</li>
-            <li>Pregunta 2</li>
-            <li>Pregunta 2</li>
-            <li>Pregunta 4</li>
-            <li>Pregunta 5</li>
-            <h3>00:00:30</h3>
+            <li>
+                Responde correctamente todas las preguntas de Riopan 
+                en menos de 30 segundos.
+            </li>
+            <li>
+                Cada pregunta tiene 3 alternativas (A, B o C).
+            </li>
+            <li>
+                Solo una respuesta es correcta.
+            </li>
+        </ul>
+        <div class="align">
+        <p class="comoJugar">Cómo responder</p>
+        <img class="iconos" src="./images/iconoPlay.png" alt="icono jugar">
+        </div>
+        <ul>
+            <li>
+                Lee atentamente las preguntas y selecciona 
+                la alternativa que consideres correcta (A, B o C).
+            </li>
+        </ul>
+        <div class="align">
+        <p class="comoJugar">Tiempo límite</p>
+        <img class="iconos" src="./images/iconoReloj.png" alt="icono reloj">
+        </div>
+        <ul>
+            <li>
+                Tienes 30 segundos por pregunta para responder el quiz.
+            </li>
         </ul>
     </div>
-    <div id="instrucciones">
-        <p>¡Demuestra tu conocimiento sobre Riopan! Responde rápido y conviértete en un experto en el alivio de la acidez estomacal.</p>
+
+    <div id="hero">
+        <p>¡DEMUESTRA TU CONOCIMIENTO SOBRE RIOPAN!</p>
+        <img src="./images/riopan.png" alt="Riopan">
+        <p>RESPONDE RÁPIDO Y CONVIÉRTETE EN UN EXPERTO 
+            EN EL ALIVIO DE LA ACIDEZ ESTOMACAL</p>
     </div>
 
     <div id="btn3" class="btn3"></div>
-    <a>
-        <div id="miElement" class="boton">
-            <audio id="sound" src="audio/click.mp3" preload="auto"></audio>
-        </div>
+    <a id="miElement" class="boton">
+        <audio id="sound" src="audio/click.mp3" preload="auto"></audio>
     </a>
+    
 </body>
 <script type="text/javascript" src="js/main.js"></script>
 </html>

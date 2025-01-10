@@ -4,9 +4,8 @@
 	box-sizing: border-box;
 	font-family: sans-serif;
 	transition: all .3s;
-	--w_card: 97%;
-	--l_card: 3.2%;
-	--h_card: 6vh;
+	--w_card: 98%;
+	--l_card: 1.5%;
 }
 
 body{
@@ -73,21 +72,18 @@ body{
 	top: 52% ;
 	width: var(--w_card);
 	left: var(--l_card);
-	height: var(--h_card);
 }
 
 .c_back2, .item_c2, .img_optionB{
 	top: 59%;
 	width: var(--w_card);
 	left: var(--l_card);
-	height: var(--h_card);
 }
 
 .c_back3, .item_c3, .img_optionC{
 	top: 66%;
 	width: var(--w_card);
 	left: var(--l_card);
-	height: var(--h_card);
 }
 
 .img_option2, 
@@ -118,12 +114,6 @@ body{
 }
 
 @media screen and (max-width: 575px) {
-
-	*{
-		--w_card: 98.5%;
-		--l_card: 1.5%;
-		--h_card: 5.6vh;
-	}
 
 	#tarjeta{
 		margin: 6.5% 2%; 

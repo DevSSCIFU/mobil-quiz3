@@ -115,12 +115,6 @@ body{
 
 @media screen and (max-width: 575px) {
 
-	*{
-		--w_card: 98.5%;
-		--l_card: 1.5%;
-		--h_card: 5.6vh;	
-	}
-
 	#tarjeta{
 		margin: 6.5% 2%; 
 	}

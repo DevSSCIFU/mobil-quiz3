@@ -4,8 +4,8 @@
 	box-sizing: border-box;
 	font-family: sans-serif;
 	transition: all .3s;
-	--w_card: 96%;
-	--l_card: 3.2%;	
+	--w_card: 98%;
+	--l_card: 1.5%;
 }
 
 body{
